@@ -9,6 +9,7 @@ const skillCategories: SkillCategory[] = [
       { name: 'Power BI' },
       { name: 'Streamlit', icon: 'streamlit-plain' },
       { name: 'PostgreSQL', icon: 'postgresql-plain' },
+      { name: 'MySQL', icon: 'mysql-plain' },
       { name: 'Python', icon: 'python-plain' },
       { name: 'Excel' },
     ],
@@ -17,6 +18,7 @@ const skillCategories: SkillCategory[] = [
     name: 'Game Dev',
     skills: [
       { name: 'Unreal Engine 5', icon: 'unrealengine-original' },
+      { name: 'Unity', icon: 'unity-plain' },
       { name: 'Godot', icon: 'godot-plain' },
       { name: 'Blender', icon: 'blender-original' },
       { name: 'Notion', icon: 'notion-plain' },
@@ -25,7 +27,9 @@ const skillCategories: SkillCategory[] = [
   {
     name: 'Software Dev',
     skills: [
+      { name: 'React', icon: 'react-original' },
       { name: 'React Native', icon: 'reactnative-original' },
+      { name: 'Django', icon: 'django-plain' },
       { name: 'PHP', icon: 'php-plain' },
       { name: 'Git', icon: 'git-plain' },
       { name: 'Linux', icon: 'linux-plain' },

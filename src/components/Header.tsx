@@ -1,4 +1,4 @@
-import { FiArrowDownRight, FiArrowUpRight, FiGithub, FiMail } from 'react-icons/fi'
+import { FiArrowDownRight, FiArrowUpRight, FiGithub, FiLinkedin, FiMail } from 'react-icons/fi'
 
 const Header = () => {
   return (
@@ -37,12 +37,12 @@ const Header = () => {
             </div>
             <h2>Syahmir<br />Supardi</h2>
             <p className="identity-role">
-              <span>JUNIOR DATA ANALYST</span>
-              <span>DATA MANAGEMENT</span>
+              <span>DATA ANALYST</span>
+              <span>AI DATA ANNOTATOR</span>
               <span>NARRATIVE DESIGNER</span>
             </p>
             <p className="identity-intro">
-              I’m currently pursuing a Bachelor of Computer Science (Hons.), with a focus on game design, software development, and artificial intelligence. I use SQL, Excel, Power BI, and Python to organize and analyze data, uncover patterns, and share clear, useful insights. My experience as a Data Analyst Officer has strengthened my evidence-led approach to complex questions.
+              I’m a data analyst with 2+ years of experience turning multi-source data into dashboards, KPI frameworks, and forecasts. As a Research Officer at the Ministry of Health Malaysia, I built dashboards and analysis that supported decisions by senior management. Today I’m a Data Annotator at Appen, producing high-quality training data for AI and machine-learning models, while pursuing a Bachelor of Computer Science (Hons.) at UiTM.
             </p>
             <p className="identity-intro">
               I’m also the founder of KenyalangKu, where I use narrative design to create Malaysian game worlds that bring local culture to players. As an ambassador for KrackedDevs, I support a builder-led community, school, and product lab that works with companies and government to turn talent into shipped work.
@@ -51,6 +51,7 @@ const Header = () => {
             <div className="identity-links">
               <a href="mailto:syahmirsupardi@gmail.com">EMAIL <FiArrowUpRight aria-hidden="true" /></a>
               <a href="https://github.com/SyahmirSupardi" target="_blank" rel="noreferrer">GITHUB <FiGithub aria-hidden="true" /></a>
+              <a href="https://www.linkedin.com/in/syahmir-supardi" target="_blank" rel="noreferrer">LINKEDIN <FiLinkedin aria-hidden="true" /></a>
               <a href="mailto:syahmirsupardi@gmail.com?subject=CV%20request">REQUEST CV <FiMail aria-hidden="true" /></a>
             </div>
             <span className="identity-barcode" aria-hidden="true" />

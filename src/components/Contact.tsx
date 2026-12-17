@@ -1,9 +1,9 @@
-import { FiArrowUpRight, FiMail, FiMessageCircle } from 'react-icons/fi'
+import { FiArrowUpRight, FiLinkedin, FiMail } from 'react-icons/fi'
 
 const Contact = () => {
   return (
     <section id="contact" className="section-wrap contact-section" aria-labelledby="contact-title">
-      <div className="section-label-row"><span>04 / CONTACT</span><span>END OF FILE — START A CONVERSATION</span></div>
+      <div className="section-label-row"><span>05 / CONTACT</span><span>END OF FILE — START A CONVERSATION</span></div>
       <div className="contact-paper">
         <span className="paper-tape contact-tape" aria-hidden="true" />
         <div className="contact-copy">
@@ -18,9 +18,9 @@ const Contact = () => {
             <span><small>Email</small><strong>syahmirsupardi@gmail.com</strong></span>
             <FiArrowUpRight className="contact-arrow" aria-hidden="true" />
           </a>
-          <a className="contact-link" href="https://wa.me/syhm_" target="_blank" rel="noreferrer">
-            <span className="contact-icon"><FiMessageCircle aria-hidden="true" /></span>
-            <span><small>WhatsApp</small><strong>Send me a message</strong></span>
+          <a className="contact-link" href="https://www.linkedin.com/in/syahmir-supardi" target="_blank" rel="noreferrer">
+            <span className="contact-icon"><FiLinkedin aria-hidden="true" /></span>
+            <span><small>LinkedIn</small><strong>syahmir-supardi</strong></span>
             <FiArrowUpRight className="contact-arrow" aria-hidden="true" />
           </a>
         </div>

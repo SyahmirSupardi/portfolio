@@ -4,6 +4,7 @@ import Footer from './components/Footer'
 import Header from './components/Header'
 import Nav from './components/Nav'
 import Portfolio from './components/Portfolio'
+import Record from './components/Record'
 
 function App() {
   return (
@@ -16,6 +17,7 @@ function App() {
           <Portfolio />
           <Experience />
         </div>
+        <Record />
         <Contact />
       </main>
       <Footer />

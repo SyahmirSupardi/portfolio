@@ -13,6 +13,7 @@ const Nav = () => {
           <a href="#about">About</a>
           <a href="#portfolio">Projects</a>
           <a href="#toolkit">Skills</a>
+          <a href="#experience">Experience</a>
         </div>
 
         <a className="nav-contact" href="#contact">
