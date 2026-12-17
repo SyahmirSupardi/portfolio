@@ -1,17 +1,31 @@
-type Skill = { name: string; icon?: string }
+import type { ComponentType } from 'react'
+import { PiMicrosoftExcelLogoFill } from 'react-icons/pi'
+import { SiTableau } from 'react-icons/si'
+
+type IconComponent = ComponentType<{ 'aria-hidden'?: boolean; className?: string }>
+type Skill = { name: string; icon?: string; Icon?: IconComponent }
+
+// Power BI has no icon in Devicon or react-icons, so draw its bar-chart mark.
+const PowerBiIcon: IconComponent = (props) => (
+  <svg viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor" {...props}>
+    <rect x="3" y="11" width="5" height="10" rx="1.2" />
+    <rect x="9.5" y="7" width="5" height="14" rx="1.2" />
+    <rect x="16" y="3" width="5" height="18" rx="1.2" />
+  </svg>
+)
 type SkillCategory = { name: string; skills: Skill[] }
 
 const skillCategories: SkillCategory[] = [
   {
     name: 'Data Analyst',
     skills: [
-      { name: 'Tableau' },
-      { name: 'Power BI' },
+      { name: 'Tableau', Icon: SiTableau },
+      { name: 'Power BI', Icon: PowerBiIcon },
       { name: 'Streamlit', icon: 'streamlit-plain' },
       { name: 'PostgreSQL', icon: 'postgresql-plain' },
       { name: 'MySQL', icon: 'mysql-plain' },
       { name: 'Python', icon: 'python-plain' },
-      { name: 'Excel' },
+      { name: 'Excel', Icon: PiMicrosoftExcelLogoFill },
     ],
   },
   {
@@ -58,20 +72,23 @@ const Experience = () => {
             <article className="skill-category" key={category.name}>
               <h3>{category.name}</h3>
               <div className="skill-icon-stack">
-                {category.skills.map((skill) => (
-                  <span
-                    className={`skill-icon-badge${skill.icon ? '' : ' skill-icon-badge--placeholder'}`}
-                    data-name={skill.name}
-                    role="img"
-                    aria-label={skill.icon ? skill.name : `${skill.name} icon unavailable`}
-                    tabIndex={0}
-                    key={skill.name}
-                  >
-                    {skill.icon
-                      ? <i className={`devicon-${skill.icon}`} aria-hidden="true" />
-                      : <span className="skill-icon-placeholder" aria-hidden="true">?</span>}
-                  </span>
-                ))}
+                {category.skills.map(({ name, icon, Icon }) => {
+                  const hasIcon = Boolean(icon || Icon)
+                  return (
+                    <span
+                      className={`skill-icon-badge${hasIcon ? '' : ' skill-icon-badge--placeholder'}`}
+                      data-name={name}
+                      role="img"
+                      aria-label={hasIcon ? name : `${name} icon unavailable`}
+                      tabIndex={0}
+                      key={name}
+                    >
+                      {icon && <i className={`devicon-${icon}`} aria-hidden="true" />}
+                      {!icon && Icon && <Icon className="skill-icon-svg" aria-hidden />}
+                      {!hasIcon && <span className="skill-icon-placeholder" aria-hidden="true">?</span>}
+                    </span>
+                  )
+                })}
               </div>
             </article>
           ))}

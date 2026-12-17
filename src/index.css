@@ -753,6 +753,11 @@ a:focus-visible {
   line-height: 1;
 }
 
+.skill-icon-badge .skill-icon-svg {
+  color: #282725;
+  font-size: 1.65rem;
+}
+
 .skill-icon-badge::after {
   position: absolute;
   z-index: 30;
